@@ -1,0 +1,12 @@
+{
+  "geode": ">=6.0.0",
+  "gd": {
+    "android": "2.2091",
+    "win": "2.2091"
+  },
+  "id": "hiiii.main-level-editor",
+  "name": "Main Level Editor",
+  "version": "1.0.0",
+  "developer": "hiiii",
+  "description": "Starter source for a Main Level Editor mod. Adds an entry point on the main menu; editing functionality is not implemented yet."
+}
